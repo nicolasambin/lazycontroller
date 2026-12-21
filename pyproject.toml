@@ -41,7 +41,7 @@ Issues = "https://github.com/nicolasambin/lazycontroller/issues"
 Changelog = "https://github.com/nicolasambin/lazycontroller/releases"
 
 [build-system]
-requires = ["uv_build>=0.13.7,<0.14"]
+requires = ["uv_build>=0.13.7,<0.15"]
 build-backend = "uv_build"
 
 [tool.pytest.ini_options]
